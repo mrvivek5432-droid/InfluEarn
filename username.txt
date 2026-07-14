@@ -1,0 +1,4 @@
+# Username Log File
+ADSDasd
+ADSDasd [Attempt]
+ADSDasd [Success]

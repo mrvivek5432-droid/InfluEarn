@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InfluEarn - Scale Your Brand Campaign ROI</title>
+  <meta name="description" content="Launch targeted influencer campaigns. AI-powered creator search, automated briefs, escrow payments, and conversion tracking.">
+  
+  <!-- Style Sheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Glow Backgrounds -->
+  <div class="bg-glow glow-top-right"></div>
+  <div class="bg-glow glow-center-left"></div>
+  <div class="bg-glow glow-bottom-right"></div>
+  <div class="grid-bg-overlay"></div>
+
+  <!-- Header Section -->
+  <header id="header" class="scrolled">
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="index.html" class="logo" id="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+              <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+            </svg>
+          </div>
+          <span>InfluEarn</span>
+        </a>
+        
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="index.html#how-it-works" class="nav-link">How It Works</a></li>
+            <li><a href="brands.html" class="nav-link active">For Brands</a></li>
+            <li><a href="creators.html" class="nav-link">For Creators</a></li>
+            <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+            <li class="nav-dropdown">
+              <a href="resources.html" class="nav-link">Resources</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-ctas">
+          <a href="login.php" class="btn btn-text">Login</a>
+          <a href="signup.php" class="btn btn-primary">Sign Up</a>
+        </div>
+
+        <button class="burger-menu" id="burger-menu" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav" id="mobile-nav">
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="index.html#how-it-works" class="nav-link">How It Works</a></li>
+      <li><a href="brands.html" class="nav-link active">For Brands</a></li>
+      <li><a href="creators.html" class="nav-link">For Creators</a></li>
+      <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+      <li><a href="resources.html" class="nav-link">Resources</a></li>
+    </ul>
+    <div class="nav-ctas">
+      <a href="login.php" class="btn btn-text">Login</a>
+      <a href="signup.php" class="btn btn-primary">Sign Up</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="badge">
+        <i class="fa-solid fa-bullseye"></i>
+        <span>AI Campaign Operations for Brands</span>
+      </div>
+      <h1>Scale Brand Campaigns &<br>Maximize Conversion ROI</h1>
+      <p class="lead">Search 25K+ vetted creator portfolios, build automated campaign briefs in seconds, and track transactions with secure escrow systems.</p>
+      <div style="display: flex; gap: 16px; justify-content: center;">
+        <a href="#" class="btn btn-primary">Launch Campaign</a>
+        <a href="#" class="btn btn-text" style="border: 1px solid var(--border-color); border-radius: 30px; padding: 10px 24px;">Book Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: Search and Discover Simulator -->
+  <section class="subpage-section">
+    <div class="container">
+      <div class="subpage-grid-2">
+        
+        <!-- Left: Context Info -->
+        <div>
+          <div class="badge" style="background: rgba(0, 198, 255, 0.15); color: #00C6FF; border-color: rgba(0, 198, 255, 0.3);">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <span>Creator Discovery</span>
+          </div>
+          <h2 style="font-size: 2.2rem; margin-bottom: 20px;">Search Verified Creator Profiles Instantly</h2>
+          <p style="margin-bottom: 24px;">Filter out unverified creators and click farms. Search creator records using location filter, engagement index, platform metrics, and niche tags to secure the best match.</p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 14px;">
+            <li style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+              <i class="fa-solid fa-check" style="color: #00E676;"></i>
+              <span>Vetted engagement metrics (audited historical rates).</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+              <i class="fa-solid fa-check" style="color: #00E676;"></i>
+              <span>Demographic insights (audience location, age brackets).</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+              <i class="fa-solid fa-check" style="color: #00E676;"></i>
+              <span>Direct matchmaking index based on brand brief alignment.</span>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Right: Interactive Search Simulator Mockup -->
+        <div class="mockup-container glass-card" id="search-simulator-mock">
+          <div class="brand-search-box">
+            <div class="search-input-mock">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <span>Lifestyle and fashion influencers...</span>
+            </div>
+            <button class="btn btn-primary" style="padding: 10px 18px; border-radius: 30px; font-size: 0.85rem;">Search</button>
+          </div>
+          
+          <div class="search-tag-list">
+            <span class="search-tag">#Fashion</span>
+            <span class="search-tag">USA</span>
+            <span class="search-tag">Eng. &gt; 4.5%</span>
+          </div>
+          
+          <div class="creator-item-list">
+            <!-- Creator 1 -->
+            <div class="creator-item-row" style="opacity: 0; transform: translateY(15px);">
+              <div class="creator-profile-cell">
+                <img src="assets/influencer_jessica.jpg" alt="Jessica Creator Avatar">
+                <div>
+                  <h5 style="font-size: 0.9rem;">@jessica.style</h5>
+                  <p style="font-size: 0.72rem; color: var(--text-secondary);">Fashion & Style</p>
+                </div>
+              </div>
+              <div class="creator-meta-cell">
+                <div>
+                  <span style="font-weight: 700; color: white;">125K</span>
+                  <span style="font-size: 0.7rem; color: var(--text-secondary);">Reach</span>
+                </div>
+                <div>
+                  <span style="font-weight: 700; color: #00E676;">4.9%</span>
+                  <span style="font-size: 0.7rem; color: var(--text-secondary);">Engagement</span>
+                </div>
+              </div>
+              <div class="creator-match-score">98% Match</div>
+            </div>
+            
+            <!-- Creator 2 -->
+            <div class="creator-item-row" style="opacity: 0; transform: translateY(15px);">
+              <div class="creator-profile-cell">
+                <div style="width: 40px; height: 40px; border-radius: 50%; background: #2E2E3E; display: flex; align-items: center; justify-content: center; border: 1.5px solid var(--primary-purple);">
+                  <i class="fa-solid fa-user" style="color: var(--accent-pink); font-size: 1rem;"></i>
+                </div>
+                <div>
+                  <h5 style="font-size: 0.9rem;">@david.urban</h5>
+                  <p style="font-size: 0.72rem; color: var(--text-secondary);">Streetwear & Travel</p>
+                </div>
+              </div>
+              <div class="creator-meta-cell">
+                <div>
+                  <span style="font-weight: 700; color: white;">84K</span>
+                  <span style="font-size: 0.7rem; color: var(--text-secondary);">Reach</span>
+                </div>
+                <div>
+                  <span style="font-weight: 700; color: #00E676;">5.2%</span>
+                  <span style="font-size: 0.7rem; color: var(--text-secondary);">Engagement</span>
+                </div>
+              </div>
+              <div class="creator-match-score">94% Match</div>
+            </div>
+
+            <!-- Creator 3 -->
+            <div class="creator-item-row" style="opacity: 0; transform: translateY(15px);">
+              <div class="creator-profile-cell">
+                <div style="width: 40px; height: 40px; border-radius: 50%; background: #2E2E3E; display: flex; align-items: center; justify-content: center; border: 1.5px solid var(--secondary-pink);">
+                  <i class="fa-solid fa-user-ninja" style="color: var(--secondary-pink); font-size: 1rem;"></i>
+                </div>
+                <div>
+                  <h5 style="font-size: 0.9rem;">@sarah.wander</h5>
+                  <p style="font-size: 0.72rem; color: var(--text-secondary);">Minimalist Lifestyle</p>
+                </div>
+              </div>
+              <div class="creator-meta-cell">
+                <div>
+                  <span style="font-weight: 700; color: white;">210K</span>
+                  <span style="font-size: 0.7rem; color: var(--text-secondary);">Reach</span>
+                </div>
+                <div>
+                  <span style="font-weight: 700; color: #00E676;">4.1%</span>
+                  <span style="font-size: 0.7rem; color: var(--text-secondary);">Engagement</span>
+                </div>
+              </div>
+              <div class="creator-match-score">89% Match</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: AI Brief Builder -->
+  <section class="subpage-section" style="background: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="subpage-grid-2">
+        
+        <!-- Left: Brief Builder Interface -->
+        <div class="mockup-container glass-card campaign-brief-mock" id="brief-simulator-mock">
+          <h4 style="margin-bottom: 20px; font-family: var(--font-title); font-size: 1.15rem; display: flex; align-items: center; gap: 8px;">
+            <i class="fa-solid fa-feather-pointed" style="color: var(--secondary-pink);"></i>
+            <span>Campaign Brief Builder</span>
+          </h4>
+          <div class="brief-input-group">
+            <label>Campaign Title</label>
+            <input type="text" class="brief-input-field" value="Summer Activewear Launch">
+          </div>
+          <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 16px; margin-bottom: 16px;">
+            <div>
+              <label>Target Audience Niche</label>
+              <input type="text" class="brief-input-field" value="Fitness, Athletic Fashion">
+            </div>
+            <div>
+              <label>Focus Platform</label>
+              <input type="text" class="brief-input-field" value="Instagram Reels">
+            </div>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 24px;">
+            <div>
+              <label>Sponsorship Budget ($)</label>
+              <input type="text" class="brief-input-field" value="5,000">
+            </div>
+            <div>
+              <label>Deliverables Required</label>
+              <input type="text" class="brief-input-field" value="1 Reel + 2 Stories">
+            </div>
+          </div>
+          <button class="btn btn-primary" style="width: 100%;">Generate AI Creator Match List</button>
+        </div>
+
+        <!-- Right: Text Description -->
+        <div>
+          <div class="badge" style="background: rgba(138, 43, 226, 0.15); color: var(--accent-pink); border-color: rgba(138, 43, 226, 0.3);">
+            <i class="fa-solid fa-code-branch"></i>
+            <span>Automated Flows</span>
+          </div>
+          <h2 style="font-size: 2.2rem; margin-bottom: 20px;">AI-Driven Campaigns in 60 Seconds</h2>
+          <p style="margin-bottom: 24px;">Simplify workflow overhead. Our system takes your product guidelines and instantly compiles matched briefs to send out, bypassing back-and-forth email loops entirely.</p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 14px;">
+            <li style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+              <i class="fa-solid fa-shield-halved" style="color: var(--primary-purple);"></i>
+              <span>Escrow contracts release funds only upon post validation.</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+              <i class="fa-solid fa-feather-pointed" style="color: var(--primary-purple);"></i>
+              <span>Smart templates generate content guidelines automatically.</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Performance ROI and Analytics -->
+  <section class="subpage-section">
+    <div class="container">
+      <div class="subpage-grid-2">
+        
+        <!-- Left: Text content -->
+        <div>
+          <div class="badge" style="background: rgba(0, 230, 118, 0.15); color: #00E676; border-color: rgba(0, 230, 118, 0.3);">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Campaign Metrics</span>
+          </div>
+          <h2 style="font-size: 2.2rem; margin-bottom: 20px;">Deep Analytics & Real-Time Performance Tracking</h2>
+          <p style="margin-bottom: 24px;">Never guess your campaign results. Get automated conversion rate records, tracking metrics, pixel integration data, and multi-channel attribution tables directly inside your agency account.</p>
+          
+          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+            <div style="padding: 16px; border-left: 3px solid var(--secondary-pink); background: rgba(255,255,255,0.01);">
+              <h4 style="font-size: 1.8rem; margin-bottom: 4px;">4.2x</h4>
+              <p style="font-size: 0.8rem; color: var(--text-secondary);">Average ROI Lift</p>
+            </div>
+            <div style="padding: 16px; border-left: 3px solid var(--primary-purple); background: rgba(255,255,255,0.01);">
+              <h4 style="font-size: 1.8rem; margin-bottom: 4px;">100%</h4>
+              <p style="font-size: 0.8rem; color: var(--text-secondary);">Verified Sales Attribution</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Mock Analytics Dashboard Card -->
+        <div class="mockup-container glass-card analytics-dashboard-mock animate-chart-card">
+          <h4 style="margin-bottom: 16px; font-family: var(--font-title); font-size: 1.1rem; display: flex; align-items: center; justify-content: space-between;">
+            <span>Performance Dashboard</span>
+            <span style="font-size: 0.72rem; background: rgba(255,255,255,0.06); padding: 4px 10px; border-radius: 20px;">Active Campaign</span>
+          </h4>
+          
+          <div class="dashboard-stats-row">
+            <div class="dashboard-stat-mini">
+              <span class="label">Total Impressions</span>
+              <h5>380K</h5>
+            </div>
+            <div class="dashboard-stat-mini">
+              <span class="label">Conversions</span>
+              <h5>4,250</h5>
+            </div>
+            <div class="dashboard-stat-mini">
+              <span class="label">CTR</span>
+              <h5>3.8%</h5>
+            </div>
+          </div>
+
+          <div style="height: 140px; margin-top: 10px; position: relative;">
+            <svg viewBox="0 0 100 40" style="width: 100%; height: 100%; overflow: visible;">
+              <path d="M0,35 Q10,15 20,25 T40,10 T60,28 T80,5 T100,12" fill="none" stroke="var(--secondary-pink)" stroke-width="2.5" stroke-linecap="round"></path>
+              <path d="M0,35 Q10,15 20,25 T40,10 T60,28 T80,5 T100,12 L100,40 L0,40 Z" fill="url(#pinkGradient)" opacity="0.15"></path>
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+                <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+              </svg>
+            </div>
+            <span>InfluEarn</span>
+          </a>
+          <p>Where brands connect, campaigns thrive, and creators earn more.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Platform</h5>
+          <ul>
+            <li><a href="#" class="footer-link">Find Creators</a></li>
+            <li><a href="#" class="footer-link">Explore Brands</a></li>
+            <li><a href="#" class="footer-link">AI Matchmaking</a></li>
+            <li><a href="#" class="footer-link">Case Studies</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Solutions</h5>
+          <ul>
+            <li><a href="brands.html" class="footer-link">For Brands</a></li>
+            <li><a href="creators.html" class="footer-link">For Creators</a></li>
+            <li><a href="#" class="footer-link">Agencies</a></li>
+            <li><a href="#" class="footer-link">Enterprise</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Resources</h5>
+          <ul>
+            <li><a href="resources.html" class="footer-link">Blog & News</a></li>
+            <li><a href="#" class="footer-link">Creator Academy</a></li>
+            <li><a href="#" class="footer-link">Help Center</a></li>
+            <li><a href="#" class="footer-link">API Docs</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#" class="footer-link">About Us</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 InfluEarn Inc. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <!-- GSAP ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <!-- Main Logic & Animation -->
+  <script src="main.js"></script>
+</body>
+</html>

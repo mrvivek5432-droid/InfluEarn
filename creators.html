@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InfluEarn - Monetize Your Influence & Earn More</title>
+  <meta name="description" content="Generate automated media kits, match with active sponsorship campaigns, and secure instant escrow payouts. Join as an InfluEarn creator.">
+  
+  <!-- Style Sheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Glow Backgrounds -->
+  <div class="bg-glow glow-top-right"></div>
+  <div class="bg-glow glow-center-left"></div>
+  <div class="bg-glow glow-bottom-right"></div>
+  <div class="grid-bg-overlay"></div>
+
+  <!-- Header Section -->
+  <header id="header" class="scrolled">
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="index.html" class="logo" id="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+              <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+            </svg>
+          </div>
+          <span>InfluEarn</span>
+        </a>
+        
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="index.html#how-it-works" class="nav-link">How It Works</a></li>
+            <li><a href="brands.html" class="nav-link">For Brands</a></li>
+            <li><a href="creators.html" class="nav-link active">For Creators</a></li>
+            <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+            <li class="nav-dropdown">
+              <a href="resources.html" class="nav-link">Resources</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-ctas">
+          <a href="login.php" class="btn btn-text">Login</a>
+          <a href="signup.php" class="btn btn-primary">Sign Up</a>
+        </div>
+
+        <button class="burger-menu" id="burger-menu" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav" id="mobile-nav">
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="index.html#how-it-works" class="nav-link">How It Works</a></li>
+      <li><a href="brands.html" class="nav-link">For Brands</a></li>
+      <li><a href="creators.html" class="nav-link active">For Creators</a></li>
+      <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+      <li><a href="resources.html" class="nav-link">Resources</a></li>
+    </ul>
+    <div class="nav-ctas">
+      <a href="login.php" class="btn btn-text">Login</a>
+      <a href="signup.php" class="btn btn-primary">Sign Up</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="badge" style="background: rgba(255, 20, 147, 0.15); color: var(--secondary-pink); border-color: rgba(255, 20, 147, 0.3);">
+        <i class="fa-solid fa-user-astronaut"></i>
+        <span>Built Specifically for Content Creators</span>
+      </div>
+      <h1>Monetize Your Audience &<br>Get Paid Instantly</h1>
+      <p class="lead">Build a live-updating media kit, unlock automated sponsorship briefs, and protect your creative work with secure upfront payments.</p>
+      <div style="display: flex; gap: 16px; justify-content: center;">
+        <a href="#" class="btn btn-primary">Join as Creator</a>
+        <a href="#" class="btn btn-text" style="border: 1px solid var(--border-color); border-radius: 30px; padding: 10px 24px;">Earnings Estimator</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: Media Kit Simulator -->
+  <section class="subpage-section">
+    <div class="container">
+      <div class="subpage-grid-2">
+        
+        <!-- Left: Interactive Media Kit -->
+        <div class="mockup-container glass-card" id="mediakit-simulator-mock" style="padding: 30px;">
+          <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+            <img src="assets/influencer_jessica.jpg" alt="Jessica Profile Avatar" style="width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--secondary-pink);">
+            <div>
+              <h4 style="font-size: 1.15rem; font-family: var(--font-title);">@jessica.style</h4>
+              <p style="font-size: 0.8rem; color: var(--text-secondary);"><i class="fa-solid fa-link"></i> Live Media Kit Profile</p>
+            </div>
+          </div>
+          
+          <div class="mediakit-grid">
+            <div class="mediakit-stat">
+              <h5 id="med-reach">125K</h5>
+              <span>Audience Reach</span>
+            </div>
+            <div class="mediakit-stat">
+              <h5 id="med-eng">4.9%</h5>
+              <span>Engagement Index</span>
+            </div>
+            <div class="mediakit-stat">
+              <h5 id="med-posts">1.2K</h5>
+              <span>Active Posts</span>
+            </div>
+            <div class="mediakit-stat">
+              <h5 id="med-niche">Fashion</h5>
+              <span>Core Category</span>
+            </div>
+          </div>
+          
+          <div style="margin-top: 20px; padding: 16px; border-radius: 12px; background: rgba(255,255,255,0.01); border: 1px solid var(--border-color);">
+            <div style="display: flex; justify-content: space-between; font-size: 0.8rem; margin-bottom: 8px;">
+              <span>Demographics (Top Location)</span>
+              <span style="font-weight: 700; color: white;">United States (62%)</span>
+            </div>
+            <div style="width: 100%; height: 6px; background: rgba(255,255,255,0.05); border-radius: 3px; overflow: hidden;">
+              <div style="width: 62%; height: 100%; background: var(--secondary-pink); border-radius: 3px;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Description -->
+        <div>
+          <div class="badge" style="background: rgba(138, 43, 226, 0.15); color: var(--accent-pink); border-color: rgba(138, 43, 226, 0.3);">
+            <i class="fa-solid fa-address-card"></i>
+            <span>Live Portfolio</span>
+          </div>
+          <h2 style="font-size: 2.2rem; margin-bottom: 20px;">Ditch Static PDFs. Use a Live Media Kit.</h2>
+          <p style="margin-bottom: 24px;">No more manually compiling screenshots of your metrics. Link your Instagram, TikTok, and YouTube channels. Our system builds a secure, live-updating media kit that you can share with brands instantly.</p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 14px;">
+            <li style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+              <i class="fa-solid fa-check" style="color: #00E676;"></i>
+              <span>Authentic API data prevents trust issues.</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+              <i class="fa-solid fa-check" style="color: #00E676;"></i>
+              <span>Shareable custom links matching your handle.</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+              <i class="fa-solid fa-check" style="color: #00E676;"></i>
+              <span>Displays past brand partnership cards automatically.</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Live Brief matching feed -->
+  <section class="subpage-section" style="background: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="subpage-grid-2">
+        
+        <!-- Left: Text -->
+        <div>
+          <div class="badge" style="background: rgba(0, 198, 255, 0.15); color: #00C6FF; border-color: rgba(0, 198, 255, 0.3);">
+            <i class="fa-solid fa-tower-broadcast"></i>
+            <span>Campaign Matchmaking</span>
+          </div>
+          <h2 style="font-size: 2.2rem; margin-bottom: 20px;">Matches Sent Directly to Your Dashboard</h2>
+          <p style="margin-bottom: 24px;">Forget cold emails. When brands build brief requests, our matching algorithm identifies matching niche creators and lists sponsorships directly in their matching boards.</p>
+          <ul style="list-style: none; display: flex; flex-direction: column; gap: 14px;">
+            <li style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+              <i class="fa-solid fa-wand-magic-sparkles" style="color: var(--secondary-pink);"></i>
+              <span>AI matches target metrics and campaign themes.</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: 10px; font-size: 0.95rem;">
+              <i class="fa-solid fa-badge-percent" style="color: var(--secondary-pink);"></i>
+              <span>Displays clear deliverables, brand guidelines, and contract budgets upfront.</span>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Right: Mock Matchmaking Feed -->
+        <div class="mockup-container glass-card" id="brief-feed-mock" style="padding: 24px;">
+          <h4 style="margin-bottom: 20px; font-family: var(--font-title); font-size: 1.15rem; display: flex; align-items: center; justify-content: space-between;">
+            <span>Active Campaign Invites</span>
+            <span style="font-size: 0.72rem; color: var(--accent-pink);">Updated Live</span>
+          </h4>
+          <div class="live-briefs-list">
+            <!-- Row 1 -->
+            <div class="brief-row" style="opacity: 0; transform: translateY(15px);">
+              <div class="brief-brand-info">
+                <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(138,43,226,0.1); border: 1px solid rgba(138,43,226,0.2); display: flex; align-items: center; justify-content: center;">
+                  <i class="fa-solid fa-dumbbell" style="color: var(--accent-pink);"></i>
+                </div>
+                <div>
+                  <h4>Aero Athletics</h4>
+                  <p style="color: var(--text-secondary);">1 Reel + 2 Stories</p>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 16px;">
+                <span class="brief-budget">$1,200</span>
+                <span style="font-size: 0.72rem; background: rgba(0, 230, 118, 0.12); color: #00E676; padding: 4px 8px; border-radius: 20px; font-weight: 600;">98% Match</span>
+              </div>
+            </div>
+            
+            <!-- Row 2 -->
+            <div class="brief-row" style="opacity: 0; transform: translateY(15px);">
+              <div class="brief-brand-info">
+                <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(255,20,147,0.1); border: 1px solid rgba(255,20,147,0.2); display: flex; align-items: center; justify-content: center;">
+                  <i class="fa-solid fa-shirt" style="color: var(--secondary-pink);"></i>
+                </div>
+                <div>
+                  <h4>Vibe Threads</h4>
+                  <p style="color: var(--text-secondary);">1 TikTok Post</p>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 16px;">
+                <span class="brief-budget">$850</span>
+                <span style="font-size: 0.72rem; background: rgba(0, 230, 118, 0.12); color: #00E676; padding: 4px 8px; border-radius: 20px; font-weight: 600;">95% Match</span>
+              </div>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="brief-row" style="opacity: 0; transform: translateY(15px);">
+              <div class="brief-brand-info">
+                <div style="width: 36px; height: 36px; border-radius: 8px; background: rgba(0,198,255,0.1); border: 1px solid rgba(0,198,255,0.2); display: flex; align-items: center; justify-content: center;">
+                  <i class="fa-solid fa-map-location-dot" style="color: #00C6FF;"></i>
+                </div>
+                <div>
+                  <h4>Wanderlust Travel</h4>
+                  <p style="color: var(--text-secondary);">1 Insta Carousel</p>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: 16px;">
+                <span class="brief-budget">$2,100</span>
+                <span style="font-size: 0.72rem; background: rgba(0, 230, 118, 0.12); color: #00E676; padding: 4px 8px; border-radius: 20px; font-weight: 600;">91% Match</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Escrow pay system -->
+  <section class="subpage-section">
+    <div class="container">
+      <div class="subpage-grid-2">
+        
+        <!-- Left: Escrow payout list mockup -->
+        <div class="mockup-container glass-card Payouts-mock" id="payouts-simulator-mock" style="padding: 24px;">
+          <h4 style="margin-bottom: 20px; font-family: var(--font-title); font-size: 1.15rem; display: flex; align-items: center; gap: 8px;">
+            <i class="fa-solid fa-circle-check" style="color: #00E676;"></i>
+            <span>Payment Escrow Ledger</span>
+          </h4>
+          <div class="payout-row">
+            <div>
+              <h5 style="font-size: 0.9rem; margin-bottom: 2px;">Summer Activewear Campaign</h5>
+              <p style="font-size: 0.75rem; color: var(--text-secondary);">Paid: July 12, 2026</p>
+            </div>
+            <div style="text-align: right; display: flex; align-items: center; gap: 16px;">
+              <span style="font-weight: 700; color: white;">$1,500</span>
+              <span class="payout-status completed">Released</span>
+            </div>
+          </div>
+          
+          <div class="payout-row">
+            <div>
+              <h5 style="font-size: 0.9rem; margin-bottom: 2px;">Vibe Cosmetics Review</h5>
+              <p style="font-size: 0.75rem; color: var(--text-secondary);">Escrow Lock: July 14, 2026</p>
+            </div>
+            <div style="text-align: right; display: flex; align-items: center; gap: 16px;">
+              <span style="font-weight: 700; color: white;">$700</span>
+              <span class="payout-status pending">In Escrow</span>
+            </div>
+          </div>
+
+          <div class="payout-row">
+            <div>
+              <h5 style="font-size: 0.9rem; margin-bottom: 2px;">Travel Video Series</h5>
+              <p style="font-size: 0.75rem; color: var(--text-secondary);">Paid: June 28, 2026</p>
+            </div>
+            <div style="text-align: right; display: flex; align-items: center; gap: 16px;">
+              <span style="font-weight: 700; color: white;">$2,000</span>
+              <span class="payout-status completed">Released</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Description -->
+        <div>
+          <div class="badge" style="background: rgba(0, 230, 118, 0.15); color: #00E676; border-color: rgba(0, 230, 118, 0.3);">
+            <i class="fa-solid fa-lock"></i>
+            <span>Payment Security</span>
+          </div>
+          <h2 style="font-size: 2.2rem; margin-bottom: 20px;">Secure Escrow Protection for All Deliverables</h2>
+          <p style="margin-bottom: 24px;">No more chasing unpaid invoices. Once you accept a campaign invite, brands deposit contract funds into the secure escrow trust. When your post matches checking standards, money releases instantly to your wallet.</p>
+          
+          <div style="display: flex; gap: 24px;">
+            <div>
+              <h4 style="font-size: 1.15rem; color: white; margin-bottom: 6px;"><i class="fa-solid fa-check-double" style="color: #00E676; margin-right: 6px;"></i> Upfront Funding</h4>
+              <p style="font-size: 0.85rem;">Brands fund contracts fully before campaigns launch.</p>
+            </div>
+            <div>
+              <h4 style="font-size: 1.15rem; color: white; margin-bottom: 6px;"><i class="fa-solid fa-hourglass-start" style="color: #FFC107; margin-right: 6px;"></i> Instant Release</h4>
+              <p style="font-size: 0.85rem;">Automated post check release payouts within 24 hours.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+                <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+              </svg>
+            </div>
+            <span>InfluEarn</span>
+          </a>
+          <p>Where brands connect, campaigns thrive, and creators earn more.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Platform</h5>
+          <ul>
+            <li><a href="#" class="footer-link">Find Creators</a></li>
+            <li><a href="#" class="footer-link">Explore Brands</a></li>
+            <li><a href="#" class="footer-link">AI Matchmaking</a></li>
+            <li><a href="#" class="footer-link">Case Studies</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Solutions</h5>
+          <ul>
+            <li><a href="brands.html" class="footer-link">For Brands</a></li>
+            <li><a href="creators.html" class="footer-link">For Creators</a></li>
+            <li><a href="#" class="footer-link">Agencies</a></li>
+            <li><a href="#" class="footer-link">Enterprise</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Resources</h5>
+          <ul>
+            <li><a href="resources.html" class="footer-link">Blog & News</a></li>
+            <li><a href="#" class="footer-link">Creator Academy</a></li>
+            <li><a href="#" class="footer-link">Help Center</a></li>
+            <li><a href="#" class="footer-link">API Docs</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#" class="footer-link">About Us</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 InfluEarn Inc. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <!-- GSAP ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <!-- Main Logic & Animation -->
+  <script src="main.js"></script>
+</body>
+</html>

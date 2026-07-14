@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InfluEarn - Simple & Flexible Pricing Plans</title>
+  <meta name="description" content="Transparent pricing plans for creators, brands, and agencies. Save 20% with annual membership. Standard escrow protection included.">
+  
+  <!-- Style Sheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Glow Backgrounds -->
+  <div class="bg-glow glow-top-right"></div>
+  <div class="bg-glow glow-center-left"></div>
+  <div class="bg-glow glow-bottom-right"></div>
+  <div class="grid-bg-overlay"></div>
+
+  <!-- Header Section -->
+  <header id="header" class="scrolled">
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="index.html" class="logo" id="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+              <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+            </svg>
+          </div>
+          <span>InfluEarn</span>
+        </a>
+        
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="index.html#how-it-works" class="nav-link">How It Works</a></li>
+            <li><a href="brands.html" class="nav-link">For Brands</a></li>
+            <li><a href="creators.html" class="nav-link">For Creators</a></li>
+            <li><a href="pricing.html" class="nav-link active">Pricing</a></li>
+            <li class="nav-dropdown">
+              <a href="resources.html" class="nav-link">Resources</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-ctas">
+          <a href="login.php" class="btn btn-text">Login</a>
+          <a href="signup.php" class="btn btn-primary">Sign Up</a>
+        </div>
+
+        <button class="burger-menu" id="burger-menu" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav" id="mobile-nav">
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="index.html#how-it-works" class="nav-link">How It Works</a></li>
+      <li><a href="brands.html" class="nav-link">For Brands</a></li>
+      <li><a href="creators.html" class="nav-link">For Creators</a></li>
+      <li><a href="pricing.html" class="nav-link active">Pricing</a></li>
+      <li><a href="resources.html" class="nav-link">Resources</a></li>
+    </ul>
+    <div class="nav-ctas">
+      <a href="login.php" class="btn btn-text">Login</a>
+      <a href="signup.php" class="btn btn-primary">Sign Up</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="badge" style="background: rgba(138, 43, 226, 0.15); color: var(--accent-pink); border-color: rgba(138, 43, 226, 0.3);">
+        <i class="fa-solid fa-tags"></i>
+        <span>Simple Tiers, No Hidden Fees</span>
+      </div>
+      <h1>Choose the Plan That<br>Fits Your Strategy</h1>
+      <p class="lead">Save up to 20% on membership plans with annual billing. Upgrade or downgrade your plan at any time inside your dashboard.</p>
+      
+      <!-- Toggle switch -->
+      <div class="pricing-toggle-container">
+        <span>Monthly Billing</span>
+        <label class="switch-label">
+          <input type="checkbox" id="billing-toggle">
+          <span class="slider"></span>
+        </label>
+        <span>Annual Billing</span>
+        <span class="discount">Save 20%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Cards Grid -->
+  <section style="padding-bottom: 80px;">
+    <div class="container">
+      <div class="pricing-grid">
+        
+        <!-- Starter Plan -->
+        <div class="pricing-card glass-card" id="pricing-card-starter">
+          <div class="plan-name">Starter</div>
+          <p class="plan-desc">For emerging creators and brands kicking off partnerships.</p>
+          <div class="plan-price" id="price-starter" data-monthly="49" data-annual="39">$49<span class="period">/mo</span></div>
+          <ul class="plan-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>5 Campaign matches / mo</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Basic analytics reports</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>1 Live media kit portfolio</span>
+            </li>
+            <li style="color: var(--text-secondary); text-decoration: line-through; opacity: 0.5;">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              <span>Secure escrow payments</span>
+            </li>
+          </ul>
+          <a href="#" class="btn btn-text" style="border: 1px solid var(--border-color); border-radius: 30px;">Get Started</a>
+        </div>
+
+        <!-- Growth Plan -->
+        <div class="pricing-card glass-card popular" id="pricing-card-growth">
+          <div class="popular-badge">Most Popular</div>
+          <div class="plan-name">Growth</div>
+          <p class="plan-desc">For scaling brands and professional content creators.</p>
+          <div class="plan-price" id="price-growth" data-monthly="149" data-annual="119">$149<span class="period">/mo</span></div>
+          <ul class="plan-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Unlimited campaign invites</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Advanced conversion attribution</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>3 Live media kit profiles</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Secure Escrow Protection</span>
+            </li>
+          </ul>
+          <a href="#" class="btn btn-primary">Choose Plan</a>
+        </div>
+
+        <!-- Agency / Enterprise Plan -->
+        <div class="pricing-card glass-card" id="pricing-card-agency">
+          <div class="plan-name">Agency Pro</div>
+          <p class="plan-desc">For marketing agencies and enterprise brands.</p>
+          <div class="plan-price" id="price-agency" data-monthly="299" data-annual="239">$299<span class="period">/mo</span></div>
+          <ul class="plan-features">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Custom AI briefs generator</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Attribution pixels + Exports</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Unlimited portfolios & teams</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span>Dedicated campaign partner</span>
+            </li>
+          </ul>
+          <a href="#" class="btn btn-text" style="border: 1px solid var(--border-color); border-radius: 30px;">Contact Sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Comparison Table -->
+  <section class="subpage-section comparison-section" style="border-top: 1px solid var(--border-color); background: rgba(255,255,255,0.005);">
+    <div class="container">
+      <h3>Detailed Feature Matrix</h3>
+      <div class="comparison-table-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Starter</th>
+              <th>Growth</th>
+              <th>Agency Pro</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>AI Matchmaking Index</td>
+              <td>Basic match</td>
+              <td>Advanced scoring</td>
+              <td>High priority</td>
+            </tr>
+            <tr>
+              <td>Active Campaigns / Mo</td>
+              <td>5</td>
+              <td>Unlimited</td>
+              <td>Unlimited</td>
+            </tr>
+            <tr>
+              <td>Auditor Verification</td>
+              <td><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></td>
+              <td><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></td>
+              <td><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></td>
+            </tr>
+            <tr>
+              <td>Attribution Pixel Tracker</td>
+              <td><svg class="cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></td>
+              <td><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></td>
+              <td><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></td>
+            </tr>
+            <tr>
+              <td>Escrow Payout System</td>
+              <td><svg class="cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></td>
+              <td><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></td>
+              <td><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></td>
+            </tr>
+            <tr>
+              <td>Custom API & Exports</td>
+              <td><svg class="cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></td>
+              <td><svg class="cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></td>
+              <td><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+                <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+              </svg>
+            </div>
+            <span>InfluEarn</span>
+          </a>
+          <p>Where brands connect, campaigns thrive, and creators earn more.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Platform</h5>
+          <ul>
+            <li><a href="#" class="footer-link">Find Creators</a></li>
+            <li><a href="#" class="footer-link">Explore Brands</a></li>
+            <li><a href="#" class="footer-link">AI Matchmaking</a></li>
+            <li><a href="#" class="footer-link">Case Studies</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Solutions</h5>
+          <ul>
+            <li><a href="brands.html" class="footer-link">For Brands</a></li>
+            <li><a href="creators.html" class="footer-link">For Creators</a></li>
+            <li><a href="#" class="footer-link">Agencies</a></li>
+            <li><a href="#" class="footer-link">Enterprise</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Resources</h5>
+          <ul>
+            <li><a href="resources.html" class="footer-link">Blog & News</a></li>
+            <li><a href="#" class="footer-link">Creator Academy</a></li>
+            <li><a href="#" class="footer-link">Help Center</a></li>
+            <li><a href="#" class="footer-link">API Docs</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#" class="footer-link">About Us</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 InfluEarn Inc. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <!-- GSAP ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <!-- Main Logic & Animation -->
+  <script src="main.js"></script>
+</body>
+</html>

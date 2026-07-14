@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InfluEarn - Knowledge Hub, Case Studies & Creator Academy</title>
+  <meta name="description" content="Explore creator guides, brand marketing strategies, and multi-channel campaign case studies. Level up your influencer ROI with InfluEarn.">
+  
+  <!-- Style Sheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Glow Backgrounds -->
+  <div class="bg-glow glow-top-right"></div>
+  <div class="bg-glow glow-center-left"></div>
+  <div class="bg-glow glow-bottom-right"></div>
+  <div class="grid-bg-overlay"></div>
+
+  <!-- Header Section -->
+  <header id="header" class="scrolled">
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="index.html" class="logo" id="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+              <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+            </svg>
+          </div>
+          <span>InfluEarn</span>
+        </a>
+        
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="index.html#how-it-works" class="nav-link">How It Works</a></li>
+            <li><a href="brands.html" class="nav-link">For Brands</a></li>
+            <li><a href="creators.html" class="nav-link">For Creators</a></li>
+            <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+            <li class="nav-dropdown">
+              <a href="resources.html" class="nav-link active">Resources</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-ctas">
+          <a href="login.php" class="btn btn-text">Login</a>
+          <a href="signup.php" class="btn btn-primary">Sign Up</a>
+        </div>
+
+        <button class="burger-menu" id="burger-menu" aria-label="Toggle Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav" id="mobile-nav">
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="index.html#how-it-works" class="nav-link">How It Works</a></li>
+      <li><a href="brands.html" class="nav-link">For Brands</a></li>
+      <li><a href="creators.html" class="nav-link">For Creators</a></li>
+      <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+      <li><a href="resources.html" class="nav-link active">Resources</a></li>
+    </ul>
+    <div class="nav-ctas">
+      <a href="login.php" class="btn btn-text">Login</a>
+      <a href="signup.php" class="btn btn-primary">Sign Up</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="subpage-hero">
+    <div class="container">
+      <div class="badge" style="background: rgba(0, 198, 255, 0.15); color: #00C6FF; border-color: rgba(0, 198, 255, 0.3);">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <span>InfluEarn Platform Hub</span>
+      </div>
+      <h1>Guides, Strategy & Insights</h1>
+      <p class="lead">Level up your campaign loops and creator scaling. Master AI matchmaking indicators, escrow security laws, and metrics tracking.</p>
+    </div>
+  </section>
+
+  <!-- Filtering controls -->
+  <section style="padding-bottom: 80px;">
+    <div class="container">
+      
+      <div class="resources-filter-nav">
+        <button class="filter-btn active" data-filter="all">All Articles</button>
+        <button class="filter-btn" data-filter="brand-strategy">Brand Strategy</button>
+        <button class="filter-btn" data-filter="creator-growth">Creator Growth</button>
+        <button class="filter-btn" data-filter="case-study">Case Studies</button>
+      </div>
+
+      <!-- Articles Grid -->
+      <div class="resources-grid" id="resources-grid">
+        
+        <!-- Card 1 -->
+        <div class="article-card glass-card" data-category="brand-strategy">
+          <div class="article-image">
+            <div style="width:100%; height:100%; background: linear-gradient(135deg, var(--primary-purple) 0%, rgba(7,7,16,0.8) 100%);"></div>
+            <span class="article-tag">Brand Strategy</span>
+          </div>
+          <div class="article-info">
+            <div class="article-meta">
+              <span>July 12, 2026</span>
+              <span>•</span>
+              <span>5 min read</span>
+            </div>
+            <h4>Calculating Real Conversion Value in Short-Form Reels</h4>
+            <p>Attribution models are shifting quickly. Discover how creator engagement indexes translate into direct purchase conversion indices.</p>
+            <a href="#" class="article-link">
+              <span>Read Article</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="article-card glass-card" data-category="creator-growth">
+          <div class="article-image">
+            <div style="width:100%; height:100%; background: linear-gradient(135deg, var(--secondary-pink) 0%, rgba(7,7,16,0.8) 100%);"></div>
+            <span class="article-tag">Creator Growth</span>
+          </div>
+          <div class="article-info">
+            <div class="article-meta">
+              <span>July 10, 2026</span>
+              <span>•</span>
+              <span>8 min read</span>
+            </div>
+            <h4>Negotiating Contracts: What Creators Need to Know About Escrow</h4>
+            <p>Stop chasing delayed invoices. Learn how smart escrow contracts protect creators and guarantee immediate payouts upon posting.</p>
+            <a href="#" class="article-link">
+              <span>Read Article</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="article-card glass-card" data-category="case-study">
+          <div class="article-image">
+            <div style="width:100%; height:100%; background: linear-gradient(135deg, #00C6FF 0%, rgba(7,7,16,0.8) 100%);"></div>
+            <span class="article-tag">Case Study</span>
+          </div>
+          <div class="article-info">
+            <div class="article-meta">
+              <span>July 05, 2026</span>
+              <span>•</span>
+              <span>6 min read</span>
+            </div>
+            <h4>Aero Athletics: Reaching 4.2x ROI on Summer Activewear Launch</h4>
+            <p>Read how a fitness brand matched with 12 lifestyle creators and secured direct sales lift using targeted campaign brief templates.</p>
+            <a href="#" class="article-link">
+              <span>Read Article</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="article-card glass-card" data-category="creator-growth">
+          <div class="article-image">
+            <div style="width:100%; height:100%; background: linear-gradient(135deg, #FFC107 0%, rgba(7,7,16,0.8) 100%);"></div>
+            <span class="article-tag">Creator Growth</span>
+          </div>
+          <div class="article-info">
+            <div class="article-meta">
+              <span>June 28, 2026</span>
+              <span>•</span>
+              <span>4 min read</span>
+            </div>
+            <h4>Optimizing Your Media Kit Profile for AI Matchmaking Matchers</h4>
+            <p>Matching engines parse tags too. Discover easy tweaks to structure your media kit page to boost matchmaking invites by 35%.</p>
+            <a href="#" class="article-link">
+              <span>Read Article</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="article-card glass-card" data-category="brand-strategy">
+          <div class="article-image">
+            <div style="width:100%; height:100%; background: linear-gradient(135deg, #00E676 0%, rgba(7,7,16,0.8) 100%);"></div>
+            <span class="article-tag">Brand Strategy</span>
+          </div>
+          <div class="article-info">
+            <div class="article-meta">
+              <span>June 22, 2026</span>
+              <span>•</span>
+              <span>7 min read</span>
+            </div>
+            <h4>Auditing Influencer Metric Quality: Spotting Bot Farms</h4>
+            <p>Fake metrics bleed budgets. Learn the engagement indicators our algorithm uses to audit creator channels and protect campaigns.</p>
+            <a href="#" class="article-link">
+              <span>Read Article</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="article-card glass-card" data-category="case-study">
+          <div class="article-image">
+            <div style="width:100%; height:100%; background: linear-gradient(135deg, var(--accent-pink) 0%, rgba(7,7,16,0.8) 100%);"></div>
+            <span class="article-tag">Case Study</span>
+          </div>
+          <div class="article-info">
+            <div class="article-meta">
+              <span>June 15, 2026</span>
+              <span>•</span>
+              <span>5 min read</span>
+            </div>
+            <h4>Vibe Threads: Scaling TikTok briefs to $120K in Store Sales</h4>
+            <p>See how a lifestyle brand leveraged 10 micro-creators on TikTok to secure record conversions and high-volume community engagement.</p>
+            <a href="#" class="article-link">
+              <span>Read Article</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Newsletter subscription -->
+      <div class="newsletter-card glass-card">
+        <h3>Subscribe to InfluEarn Insights</h3>
+        <p>Get weekly analyses of creator marketing data, escrow security legislation, and direct Attribution tips sent to your inbox.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+          <input type="email" placeholder="Enter your business email" required>
+          <button type="submit" class="btn btn-primary">Subscribe Now</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+                <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+              </svg>
+            </div>
+            <span>InfluEarn</span>
+          </a>
+          <p>Where brands connect, campaigns thrive, and creators earn more.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Platform</h5>
+          <ul>
+            <li><a href="#" class="footer-link">Find Creators</a></li>
+            <li><a href="#" class="footer-link">Explore Brands</a></li>
+            <li><a href="#" class="footer-link">AI Matchmaking</a></li>
+            <li><a href="#" class="footer-link">Case Studies</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Solutions</h5>
+          <ul>
+            <li><a href="brands.html" class="footer-link">For Brands</a></li>
+            <li><a href="creators.html" class="footer-link">For Creators</a></li>
+            <li><a href="#" class="footer-link">Agencies</a></li>
+            <li><a href="#" class="footer-link">Enterprise</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Resources</h5>
+          <ul>
+            <li><a href="resources.html" class="footer-link">Blog & News</a></li>
+            <li><a href="#" class="footer-link">Creator Academy</a></li>
+            <li><a href="#" class="footer-link">Help Center</a></li>
+            <li><a href="#" class="footer-link">API Docs</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#" class="footer-link">About Us</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 InfluEarn Inc. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <!-- GSAP ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <!-- Main Logic & Animation -->
+  <script src="main.js"></script>
+</body>
+</html>
